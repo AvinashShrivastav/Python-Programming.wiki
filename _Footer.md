@@ -1,0 +1,1 @@
+How to contribute is also pretty simple: submit me a pull request of study material relevant to the repository
