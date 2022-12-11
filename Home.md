@@ -1,0 +1,2 @@
+Welcome to the Python-Programming wiki!
+The repository is intended for students of Python Programming as DSE Course, who have difficulties finding their way through various topics and searching for relevant information on their own. Navigating between several pdfs and searching for content kills time. By proving everything related to the topic at once place, we hope to keep students engaged by providing them with everything they need in one place!
